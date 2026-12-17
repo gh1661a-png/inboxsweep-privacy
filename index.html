@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>개인정보처리방침 — InboxSweep</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px 20px; font-family: -apple-system, "Segoe UI", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 15px; line-height: 1.7; color: #1f2937; background: #f9fafb; }
+  main { max-width: 760px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 32px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  h2 { margin-top: 32px; font-size: 19px; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; }
+  h3 { margin-top: 24px; font-size: 16px; }
+  .note { background: #fff7ed; border: 1px solid #fdba74; border-radius: 8px; padding: 12px; margin: 16px 0; }
+  .meta { color: #6b7280; font-size: 13px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  footer { margin-top: 32px; font-size: 13px; color: #6b7280; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개인정보처리방침 — InboxSweep</h1>
+  <p class="meta">시행일: 2026-12-17</p>
+
+  <h2>한국어</h2>
+
+  <h3>1. 수집하는 정보</h3>
+  <p>InboxSweep은 Gmail 받은편지함 목록 화면에서 다음 정보만 읽습니다.</p>
+  <ul>
+    <li>발신자 이름</li>
+    <li>발신자 이메일 주소</li>
+    <li>발신자별 메일 통수</li>
+    <li>메일 제목(큰 메일 찾기 기능에서만 사용)</li>
+    <li>메일 크기(큰 메일 찾기 기능에서만 사용)</li>
+    <li>메일 식별자(스레드 ID, 삭제할 메일을 선택하는 데만 사용)</li>
+  </ul>
+  <p>이 정보는 모두 사용자의 기기에서만 처리합니다. 실제 Gmail 발신자 목록은 기기의 메모리에만 두고 저장하지 않습니다.</p>
+
+  <h3>2. 수집하지 않는 정보</h3>
+  <ul>
+    <li>이메일 본문은 수집하지 않습니다.</li>
+    <li>첨부파일 내용은 수집하지 않습니다.</li>
+    <li>비밀번호, 결제 정보는 수집하지 않습니다.</li>
+  </ul>
+
+  <h3>3. 서버 없음 · 제3자 전송 없음</h3>
+  <p>InboxSweep 확장 프로그램 자체에는 서버가 없습니다. 위 1번 정보는 외부 서버로 전송되지 않으며, 제3자에게 제공·판매하지 않습니다. 모든 처리는 사용자의 기기 안에서 일어납니다.</p>
+  <p>단, 유료 대기 신청은 확장 프로그램이 수집·전송하지 않습니다. 사용자가 Google Forms에 직접 입력합니다(아래 5번 참조).</p>
+
+  <h3>4. 기기에 저장되는 정보</h3>
+  <p>다음 정보만 브라우저의 로컬 저장소(chrome.storage.local)에 저장합니다. 기기 안에만 있습니다.</p>
+  <ul>
+    <li>무료 구독취소 사용 횟수(남은 횟수 계산용)</li>
+    <li>삭제·정리 실적(삭제한 발신자 수·통수, 정리한 저장공간 MB)</li>
+    <li>데모 모드용 내장 모의 데이터의 처리 상태(사용자 메일 정보가 아닙니다)</li>
+  </ul>
+  <p>유료 대기 신청 정보는 chrome.storage에 저장되지 않습니다.</p>
+
+  <h3>5. 유료 대기 신청 (Google Forms)</h3>
+  <p>유료 버전 출시 안내를 위한 대기 신청은 Google Forms로 받습니다. 신청자가 폼에 직접 입력하는 항목은 다음과 같습니다.</p>
+  <ul>
+    <li>이름</li>
+    <li>이메일</li>
+    <li>알림 수신 동의</li>
+    <li>관심 있는 유료 기능</li>
+  </ul>
+  <p>이 정보는 Google Forms에 저장되며, Pro 출시 안내 외의 용도로 쓰지 않습니다. 삭제 요청이 오면 즉시 삭제합니다. 폼에 입력한 정보에는 Google의 개인정보처리방침이 적용되며, 확장 프로그램은 폼 응답을 읽지 않습니다.</p>
+  <p>대기 신청 폼: <a href="https://docs.google.com/forms/d/e/1FAIpQLSccDksBeXdzZOrbJRtKGqDQCZc_YDyBZLc2tqyrRXdF9JPrEQ/viewform">https://docs.google.com/forms/d/e/1FAIpQLSccDksBeXdzZOrbJRtKGqDQCZc_YDyBZLc2tqyrRXdF9JPrEQ/viewform</a></p>
+
+  <h3>6. 사용하는 권한</h3>
+  <ul>
+    <li><code>storage</code>: 위 4번 정보를 기기에 저장하기 위해 사용합니다.</li>
+    <li><code>activeTab</code>: 활성 탭이 Gmail(mail.google.com)인지 확인하는 데만 사용합니다.</li>
+    <li><code>mail.google.com</code> 호스트 권한(content script): Gmail 목록 화면에서 위 1번 정보를 읽기 위해 동작합니다. Gmail 페이지 밖에서는 동작하지 않습니다.</li>
+    <li>Gmail API(제한 범위 포함)는 사용하지 않습니다.</li>
+  </ul>
+
+  <h3>7. 문의</h3>
+  <p>이메일: gh1661a@gmail.com</p>
+
+  <h2>English</h2>
+  <p class="meta">Effective date: December 17, 2026</p>
+
+  <h3>1. Information we collect</h3>
+  <p>InboxSweep reads only the following information from the Gmail inbox list view:</p>
+  <ul>
+    <li>Sender name</li>
+    <li>Sender email address</li>
+    <li>Number of messages per sender</li>
+    <li>Message subject (used only by the large-mail finder)</li>
+    <li>Message size (used only by the large-mail finder)</li>
+    <li>Message identifier (thread ID, used only to select a message for deletion)</li>
+  </ul>
+  <p>All of this information is processed on the user's device only. The actual Gmail sender list is kept in the device's memory and is not stored.</p>
+
+  <h3>2. Information we do NOT collect</h3>
+  <ul>
+    <li>We do not collect email bodies.</li>
+    <li>We do not collect attachment contents.</li>
+    <li>We do not collect passwords or payment information.</li>
+  </ul>
+
+  <h3>3. No server · No third-party sharing</h3>
+  <p>The InboxSweep extension itself has no server. The information in section 1 is never sent to any external server and is never shared with or sold to any third party. All processing happens on the user's device.</p>
+  <p>Exception: the paid waitlist is not collected or sent by the extension. Users enter it directly in Google Forms (see section 5).</p>
+
+  <h3>4. Information stored on the device</h3>
+  <p>Only the following information is stored in the browser's local storage (chrome.storage.local). It stays on the device.</p>
+  <ul>
+    <li>Free unsubscribe usage count (used to calculate the remaining count)</li>
+    <li>Deletion and cleanup records (number of senders and messages deleted, MB freed)</li>
+    <li>Processing state of the built-in demo mock data (not user mail information)</li>
+  </ul>
+  <p>Waitlist information is not stored in chrome.storage.</p>
+
+  <h3>5. Paid waitlist (Google Forms)</h3>
+  <p>Waitlist signups for the paid version launch notice are collected through Google Forms. Applicants enter the following directly in the form:</p>
+  <ul>
+    <li>Name</li>
+    <li>Email</li>
+    <li>Consent to receive the launch notice</li>
+    <li>Interested paid feature</li>
+  </ul>
+  <p>This information is stored in Google Forms and is used only for the Pro launch notice. It is deleted immediately on request. Google's privacy policy applies to the information entered in the form, and the extension does not read form responses.</p>
+  <p>Waitlist form: <a href="https://docs.google.com/forms/d/e/1FAIpQLSccDksBeXdzZOrbJRtKGqDQCZc_YDyBZLc2tqyrRXdF9JPrEQ/viewform">https://docs.google.com/forms/d/e/1FAIpQLSccDksBeXdzZOrbJRtKGqDQCZc_YDyBZLc2tqyrRXdF9JPrEQ/viewform</a></p>
+
+  <h3>6. Permissions used</h3>
+  <ul>
+    <li><code>storage</code>: used only to store the information in section 4 on the device.</li>
+    <li><code>activeTab</code>: used only to check whether the active tab is Gmail (mail.google.com).</li>
+    <li><code>mail.google.com</code> host permission (content script): runs on the Gmail list view to read the information in section 1. It does not run outside Gmail pages.</li>
+    <li>We do not use the Gmail API (including restricted scopes).</li>
+  </ul>
+
+  <h3>7. Contact</h3>
+  <p>Email: gh1661a@gmail.com</p>
+
+  <footer>InboxSweep</footer>
+</main>
+</body>
+</html>
